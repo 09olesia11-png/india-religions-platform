@@ -1,0 +1,6 @@
+[theme]
+base = "light"
+primaryColor = "#E8720C"          # шафран
+backgroundColor = "#FFF7E6"       # тёплая слоновая кость
+secondaryBackgroundColor = "#FFF3DD"
+textColor = "#3B1F13"             # тёмный «землистый»
